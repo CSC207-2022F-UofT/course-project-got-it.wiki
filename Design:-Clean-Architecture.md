@@ -5,7 +5,7 @@ Beginning with our innermost layer are the entities. Our entities are what repre
 Our second layer is the use case layer. This layer is responsible for pure business logic, a single business action for each case. 
 ### Interface Adapters
 The third layer is the code's interfaces and adapters. This layer is responsible for retrieving and storing data. It makes it so that business logic gets converted into a format the mechanisms can understand. 
-### Entities
+### User Interface
 Finally, the fourth and outermost layer is the frameworks and drivers which allow the user to interact with the program.
 
 ***
